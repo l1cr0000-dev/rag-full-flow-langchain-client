@@ -1,0 +1,12 @@
+{"query":"个人版订阅在什么时间范围内可以无理由退款？","relevant_doc_ids":["customer-refund-policy"]}
+{"query":"企业版年度合同退款需要哪些审批或材料？","relevant_doc_ids":["customer-refund-policy"]}
+{"query":"哪些售后场景明确不支持退款？","relevant_doc_ids":["customer-refund-policy"]}
+{"query":"P0 故障需要多久拉起应急群，谁担任负责人？","relevant_doc_ids":["incident-response-runbook"]}
+{"query":"P1 故障和 P2 故障在响应要求上有什么区别？","relevant_doc_ids":["incident-response-runbook"]}
+{"query":"P0 故障复盘文档必须包含哪些内容？","relevant_doc_ids":["incident-response-runbook"]}
+{"query":"差旅报销超过 30 天提交需要谁审批？","relevant_doc_ids":["employee-expense-policy"]}
+{"query":"住宿费报销除了发票还需要什么材料？","relevant_doc_ids":["employee-expense-policy"]}
+{"query":"一线城市和其他城市的住宿报销标准分别是多少？","relevant_doc_ids":["employee-expense-policy"]}
+{"query":"生产 RAG 为什么要同时使用向量检索和 BM25？","relevant_doc_ids":["rag-ops-playbook"]}
+{"query":"Rerank 应该放在 RAG 链路的哪个阶段，candidate_k 为什么通常大于 top_k？","relevant_doc_ids":["rag-ops-playbook"]}
+{"query":"MMR 在进入大模型上下文前解决什么问题？","relevant_doc_ids":["rag-ops-playbook"]}

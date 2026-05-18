@@ -1,0 +1,3 @@
+{"query": "RAG 为什么要在向量检索后加入 rerank？", "relevant_doc_ids": ["rag-retrieval"]}
+{"query": "评测 RAG 命中率和幻觉率应该看哪些指标？", "relevant_doc_ids": ["rag-evaluation"]}
+

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/
+node_modules/
+dist/
+build/
+coverage/
+data/uploads/
+*.pyc
+*.log
